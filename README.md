@@ -111,8 +111,8 @@ No license has been applied yet. Before allowing reuse or redistribution, the re
 
 Copyright © 2026 UnitSprout. All rights reserved.
 
-No open-source licence is granted for this repository. It is publicly available for viewing and educational reference.
+This repository has no open-source licence. It is publicly available for viewing and educational reference.
 
-Any use beyond the permissions provided by GitHub's Terms of Service requires prior written permission from the repository owner.
+No permission is granted to reuse, modify, redistribute, or commercially use this project outside the permissions provided by GitHub's Terms of Service.
 
-For permission to use or reproduce any part of this project, please contact the repository owner.
+For permission to use any part of this project beyond those permissions, please contact the repository owner.
