@@ -18,18 +18,11 @@ Speed units vary by context. Knots are commonly used in marine and aviation cont
 
 This library performs unit conversion only. It does not calculate wind speed, airspeed, ground speed, current, or navigation safety limits.
 
-## Installation
+## Source code overview
 
-The project currently has no runtime dependencies. Clone or download the repository and import the function from `src/index.js`.
+This repository documents a JavaScript implementation of speed conversions between knots, kilometers per hour, miles per hour, meters per second, and feet per second.
 
-```js
-import { convertSpeed } from "./src/index.js";
-
-const knots = convertSpeed(100, "km/h", "knots");
-const mph = convertSpeed(100, "km/h", "mph");
-
-console.log(knots); // approximately 53.9956803
-console.log(mph);   // approximately 62.1371192
+The source files are publicly available for inspection and educational reference. This project is not offered as a third-party package or as a reusable software library.
 ```
 
 ## Supported units and aliases
