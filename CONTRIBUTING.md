@@ -1,11 +1,11 @@
-# Contributing
+# Contributions and feedback
 
-Thanks for helping improve this reference.
+UnitSprout publishes this repository as a public technical reference.
 
-- Keep the library dependency-free unless a dependency is clearly necessary.
-- Add tests for every new unit, alias, or conversion behavior.
-- Use authoritative standards or government references for conversion factors.
-- Do not round values inside the conversion function; round only for presentation.
-- Clearly document assumptions and unit definitions.
+You are welcome to report factual errors, incorrect conversion values, or broken references by opening an issue.
 
-Run `npm test` before submitting a change.
+Please include the affected unit, the expected result, and a reliable supporting source.
+
+Code contributions, redistribution, and reuse of this project's source code are not being invited or licensed.
+
+Copyright © 2026 UnitSprout. All rights reserved.
