@@ -28,7 +28,7 @@ The source files are publicly available for inspection and educational reference
 ## Supported units and aliases
 
 | Canonical unit | Common inputs accepted |
-|---|---|
+
 | `knots` | `knot`, `kn`, `kt`, `kts` |
 | `km/h` | `kmh`, `kph`, `km/hr`, `kmph`, kilometer/kilometre per hour variants |
 | `mph` | `mi/h`, mile/miles per hour |
