@@ -102,11 +102,6 @@ The tests cover the published example conversions, reverse conversions, aliases,
 
 Bug reports, corrections to references, and improvements to test coverage are welcome. Please include the expected result, units, and a reliable reference for any proposed conversion-factor change.
 
-## License
-
-No license has been applied yet. Before allowing reuse or redistribution, the repository owner should choose and add an appropriate open-source license. GitHub's guidance explains [how to choose a license](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository).
----
-
 ## Copyright and permissions
 
 Copyright © 2026 UnitSprout. All rights reserved.
