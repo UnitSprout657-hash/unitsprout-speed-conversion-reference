@@ -1,0 +1,42 @@
+UnitSprout GitHub Speed Conversion Reference — QA Report
+
+Project: unitsprout-speed-conversion-reference
+Prepared: 2026-12-05
+
+CONTENTS
+- README.md: purpose, units, formulas, usage, references, contribution guidance
+- src/index.js: dependency-free speed conversion module
+- test/speed.test.js: automated test suite
+- package.json: Node.js package metadata and test command
+- CONTRIBUTING.md: contribution and test guidance
+- .gitignore: common local files to omit
+
+TEST RESULTS
+Command: node --test
+Passed: 9
+Failed: 0
+
+Coverage includes:
+1. Five supported canonical units
+2. 100 km/h to knots
+3. 100 km/h to mph
+4. 100 km/h to m/s
+5. 100 km/h to ft/s
+6. Common unit aliases and reverse conversions
+7. Same-unit conversion
+8. Invalid numeric values
+9. Unsupported and empty units
+
+REFERENCE BASIS
+- International nautical mile: 1,852 metres
+- International mile: 1,609.344 metres
+- International foot: 0.3048 metres
+- All conversions are performed via metres per second.
+
+LICENSE
+No license file is included. The repository owner should choose and add a license after reviewing the permissions it grants. A public repository does not automatically grant broad reuse rights to third parties.
+
+PUBLISHING NOTE
+The repository is intended to be a small useful reference library, not an empty backlink page. Linking from its README to UnitSprout is relevant to the project's purpose, but it does not guarantee ranking credit or search traffic.
+
+No deployment to UnitSprout or publication to GitHub has been performed by this package build.

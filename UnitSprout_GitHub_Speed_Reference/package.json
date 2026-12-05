@@ -1,0 +1,13 @@
+{
+  "name": "unitsprout-speed-conversion-reference",
+  "version": "1.0.0",
+  "description": "A small, dependency-free JavaScript reference for converting knots, km/h, mph, m/s and ft/s.",
+  "type": "module",
+  "private": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
